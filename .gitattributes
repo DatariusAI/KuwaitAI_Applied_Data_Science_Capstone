@@ -1,0 +1,2 @@
+# Strip notebook outputs on commit to prevent accidental credential leaks
+*.ipynb filter=nbstripout
